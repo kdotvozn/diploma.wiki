@@ -78,3 +78,4 @@ ansible-playbook -i inventory.txt main.yml
 
 Useful links:
 https://www.jenkins.io/doc/tutorials/tutorial-for-installing-jenkins-on-AWS/#configure-jenkins
+https://www.youtube.com/watch?v=ZuAdOsPfQfk

@@ -1,4 +1,4 @@
-We can install Jenkins manually or .
+We can install Jenkins manually or using Ansible.
 
 To configure the ansible to install Jenkins, run these commands:
 
